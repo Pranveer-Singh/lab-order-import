@@ -2,7 +2,7 @@
 
 Clients send a laboratory their test orders as CSV files, and the files are never perfect. This project checks each file, loads the good rows into a SQL database, and records why every other row was rejected, so the client can be told exactly what to fix.
 
-I worked on laboratory systems, where getting client data in cleanly was a big part of the job. This is a small example of that kind of problem, written from scratch. **The laboratory, clients, tests, limits and orders are all invented, and nothing here comes from a past employer.** I built it with AI assistance.
+I worked on laboratory systems, where getting client data in cleanly was a big part of the job. This is a small example of that kind of problem, written from scratch. **The laboratory, clients, tests, limits and orders are all invented, and nothing here comes from a past employer.** Built with Claude.
 
 ## Run it
 
