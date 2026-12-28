@@ -1,0 +1,13 @@
+{
+  "name": "lab-order-import",
+  "version": "1.0.0",
+  "description": "Checks laboratory order files, loads the good rows into SQL and explains every rejected row",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "import": "node --disable-warning=ExperimentalWarning src/import.js",
+    "report": "node --disable-warning=ExperimentalWarning src/report.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
